@@ -1,0 +1,35 @@
+# ---------- 通用 ----------
+.DS_Store
+Thumbs.db
+*.log
+
+# ---------- 环境变量与密钥 ----------
+.env
+.env.*
+!.env.example
+
+# ---------- Python / 后端 ----------
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+build/
+.uv-cache/
+.pytest_cache/
+.mypy_cache/
+
+# ---------- 运行产物 ----------
+output/
+tmp/
+chroma_db/
+*.sqlite3
+
+# ---------- 前端 ----------
+node_modules/
+dist/
+*.local
+
+# ---------- IDE ----------
+.idea/
+.vscode/
